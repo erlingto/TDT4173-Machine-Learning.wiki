@@ -71,6 +71,4 @@ Root
    |__Study
       |
       |__csv
-
-
 ```
