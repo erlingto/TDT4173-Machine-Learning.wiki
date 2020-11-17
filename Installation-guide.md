@@ -44,4 +44,33 @@ If you use a Python version older then  3.2, run this program for installing ult
 "pip install argparse pathlib".
 
 ## User Guide
-Run "main.py" for starting the program. "main.py" accepts parameters for d
+Run "main.py" for starting the program. The "main.py" script accepts the following parameters:
+* **--type** (""convpool" or "capsnet") Which model to run. Default is "convpool".
+* **--mode** ("train" or "study") Which mode to run. Default is "train".
+* **--load_weights** (True or false) Wether to load the previuosly saved weights or not. Default is False.
+* **--plot** (True or false) Wether to plot graphs after training process or not. Default is True.
+* **--n_trials** (Int value) Number of trials when in study mode. Default is 10.
+* **--use_cuda** (True or false) Wether do tensions operations on GPU or CPU. Default is False.
+
+## Folder structure
+```
+Root
+|
+|__Data
+|  |
+|  |___Processed
+|      |
+|      |__test
+|      |
+|      |__train
+|
+|__Models
+|
+|__Results
+   |
+   |__Study
+      |
+      |__csv
+
+
+```
