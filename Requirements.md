@@ -1,8 +1,8 @@
 # Project requirements
-## Follow the installation guide
+### Follow the installation guide
 * pythorch
 
-## Install with the "pip install 'package_name'" command:
+### Install with the "pip install 'package_name'" command:
 * glob
 * matplotlib
 * imutils
@@ -11,7 +11,7 @@
 * joblib
 * numpy
 
-#Pre-installed in python
+### Pre-installed in python
 * pathlib
 * argpargs
 * PIL (Python Imaging Library)
