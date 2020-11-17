@@ -3,13 +3,12 @@
 * pythorch
 
 ### Install with the "pip install 'package_name'" command:
-* glob
 * matplotlib
 * imutils
 * opencv-python
 * optuna
 * joblib
-* numpy
+* numpy version 1.19.3
 
 ### Pre-installed in python
 * pathlib
